@@ -23,17 +23,17 @@ Figure 2: Arduino UNO* board
 
 The following table provides a summary of Arduino 101 and Arduino UNO board features.
 
-Product Highlights	Arduino 101* board	Arduino UNO* board
-Microcontroller	Intel® CurieTM module	Atmel ATmega328P*
-Operating Voltage	3.3 V (5V tolerant I/O)	5 V
-CPU Speed	32 MHz	16 MHz crystal oscillator
-Architecture	32-bit Intel® QuarkTM SE SoC	8-bit
-Flash memory	196 KB	32 KB
-SRAM	24 KB	2 KB
-EEPROM	1 KB	1 KB
-OS	Open source RTOS	NA
-Clock Speed	32 MHz	16 MHz
-Features	Integrated digital signal	Used as DSP
+Product Highlights	Arduino 101* board	        Arduino UNO* board
+Microcontroller	       Intel® CurieTM module       	 Atmel ATmega328P*
+Operating Voltage	3.3 V (5V tolerant I/O)	          5 V
+CPU Speed	         32 MHz	                         16 MHz crystal oscillator
+Architecture	        32-bit Intel® QuarkTM SE SoC     8-bit
+Flash memory	         196 KB	                          32 KB
+SRAM              	24 KB	                            2 KB
+EEPROM	                 1 KB	                            1 KB
+OS	               Open source RTOS                 	NA
+Clock Speed	         32 MHz                         	16 MHz
+Features	          Integrated digital signal       	Used as DSP
  	Processor (DSP) sensor hub with 6-axis combo sensor with accelerometer and gyroscope	 
 Bluetooth®	Bluetooth® low energy	NA
 Digital I/O pins	14 digital input/output pins	14 digital input/output pins

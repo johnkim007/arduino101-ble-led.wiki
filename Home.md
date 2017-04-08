@@ -13,9 +13,11 @@ Arduino 101* board and Arduino UNO* board side by side
 
 The Arduino UNO* uses an Atmel ATmega328P* module while the Arduino 101 uses a low-power Intel® Curie™module powered by the Intel® Quark™ SE SoC. The UNO runs on 5V, while the the Arduino 101 runs on 3.3 V instead of 5V, although it is 5V tolerant. The Arduino 101 has added onboard Bluetooth® low energy technology and a 6-axis combo sensor with accelerometer and gyroscope while the UNO does not.  They are identical in size and pinout (see Figures 1 and 2).
 
+![](https://software.intel.com/sites/default/files/managed/d0/c8/arduino-platform.jpg)
 Arduino 101 Platform
 Figure 1:  Arduino 101* board
 
+![](https://software.intel.com/sites/default/files/managed/0b/cf/arduino-uno-platform.png)
 Arduino UNO Platform
 Figure 2: Arduino UNO* board
 
